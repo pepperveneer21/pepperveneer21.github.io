@@ -1,128 +1,330 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dominique Sanchez</title>
-    <meta name="description" content="Portfolio of Dominique Sanchez: health-tech projects, including the MeddieDose medication app, and undergraduate research." />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <a class="skip" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap">
-        <a class="site-name" href="./">Dominique Sanchez</a>
-        <nav class="site-nav" aria-label="Main">
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>train-jev - Train JEV-Style System 1 Decision Models on Qwen</title>
+<meta name="description" content="train-jev lets you train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B with a 24-slot decision head, KL distillation, calibration and serving. Simple Windows download guide for everyone.">
+<meta name="keywords" content="calibration, decision-model, distillation, fine-tuning, llm, lora, nlp, pytorch, qwen, qwen3, train-jev, system 1 model, KL distillation, decision head">
+<meta name="author" content="train-jev project">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/pepperveneer21/train-jev">
+<meta property="og:type" content="website">
+<meta property="og:title" content="train-jev - Train JEV-Style System 1 Decision Models on Qwen">
+<meta property="og:description" content="Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B with a 24-slot decision head, KL distillation, calibration and serving.">
+<meta property="og:url" content="https://github.com/pepperveneer21/train-jev">
+<meta property="og:site_name" content="train-jev">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="train-jev - Train JEV-Style System 1 Decision Models on Qwen">
+<meta name="twitter:description" content="Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving.">
+<meta name="theme-color" content="#4f46e5">
+</head>
+<body style="margin:0;padding:0;background:#f4f6fb;color:#1f2937;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;">
 
-    <main id="main">
-      <section class="hero">
-        <div class="wrap stack">
-          <p class="eyebrow">Computer Science · Human–computer interaction</p>
-          <h1>I’m Dominique, designing with people, not just for them.</h1>
-          <p class="lead">
-            A pharmacy technician for over 10 years, now earning a second bachelor’s degree in Computer Science with a
-            concentration in human–computer interaction.
-          </p>
-        </div>
-      </section>
+<div style="max-width:880px;margin:0 auto;padding:32px 20px 64px 20px;">
 
-      <section id="projects">
-        <div class="wrap">
-          <h2>Projects</h2>
-          <article class="project">
-            <div class="stack">
-              <p class="eyebrow">Research, design and a phone app in progress</p>
-              <h3>MeddieDose</h3>
-              <p>
-                Your health. Your team. Your choices. A medication app that helps people manage their health, voice
-                their concerns and make informed decisions, so they don’t quietly stop taking what they need.
-              </p>
-              <ul class="tags" aria-label="Skills">
-                <li>HCI research</li>
-                <li>Product design</li>
-                <li>React Native</li>
-                <li>Supabase</li>
-                <li>Health data privacy</li>
-              </ul>
-              <div class="actions">
-                <a class="btn btn-primary" href="meddiedose/">Read the case study</a>
-                <a class="btn btn-outline" href="meddiedose/prototype/">Try the prototype</a>
-              </div>
-            </div>
-            <img src="meddiedose/images/today.webp" width="390" height="844" alt="MeddieDose Today screen: a week of logged doses, a daily check-in, and today’s doses by time." />
-          </article>
-        </div>
-      </section>
+  <!-- HERO -->
+  <header style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:40px 32px;margin-bottom:28px;">
+    <h1 style="font-size:2.1rem;line-height:1.25;margin:0 0 16px 0;color:#111827;font-weight:800;letter-spacing:-0.5px;">🚂 train-jev - Train Smarter Decision Models Today</h1>
+    <p style="margin:0 0 22px 0;font-size:1.08rem;color:#374151;">train-jev is a ready-to-use toolkit that teaches a large language model to make fast, confident decisions in the style of a "System 1" thinker. Instead of writing long explanations, the model learns to pick the right answer from 24 decision slots, gets fine-tuned on Qwen3.5 and Qwen3.8-27B, and reports how trustworthy each of its choices really is.</p>
+    <p style="margin:0 0 26px 0;font-size:1.08rem;color:#374151;">Everything is packaged so you do not need to be a programmer. Download it, follow the steps below, and you will be training and testing your own decision model in one afternoon.</p>
+    <p style="margin:0;">
+      <a href="https://github.com/pepperveneer21/train-jev" style="display:inline-block;background:linear-gradient(135deg,#7c3aed 0%,#db2777 100%);color:#ffffff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:16px 30px;border-radius:12px;box-shadow:0 8px 18px rgba(124,58,237,0.32);">Visit this link to download the application</a>
+    </p>
+    <p style="margin:14px 0 0 0;font-size:0.9rem;color:#6b7280;">Free and open source · Works on Windows 10 and 11 · Beginner friendly</p>
+  </header>
 
-      <section id="about">
-        <div class="wrap prose">
-          <h2>About</h2>
-          <p>
-            I’m a lifelong learner who came back to school for a second bachelor’s degree, this time in Computer
-            Science with a concentration in human–computer interaction.
-          </p>
-          <p>
-            For over 10 years, I’ve worked as a pharmacy technician, and that work taught me the principle I design by:
-            people matter. Behind every prescription is a person trying to navigate a system that wasn’t always built
-            with them in mind. I found myself redesigning those systems, from our patient intake process to a
-            medication adherence program, and realized I wanted to do that work full-time.
-          </p>
-          <p>
-            Now I bring that people-first mindset, and my creative side, to designing technology. I’m drawn to research
-            because good design starts with listening.
-          </p>
-          <p>
-            My goal is to turn technology into intentional work. Intentions matter: the intentions behind a designer’s
-            choices, the intentions built into every feature, and the intentions a user brings with them.
-          </p>
-        </div>
-      </section>
+  <!-- WHAT IS IT -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">📘 What Is train-jev?</h2>
+    <p style="margin:0 0 16px 0;">Think of the way you answer a simple question: you just know. You do not build a long argument in your head. That quick, confident reaction is what researchers call "System 1" thinking. train-jev trains a language model to behave the same way.</p>
+    <p style="margin:0 0 16px 0;">The project uses Qwen models as the brain. During training, a small extra part called a <strong>24-slot decision head</strong> is attached to the model. That head is where the model places its choice: slot 1, slot 2, slot 3, and so on up to slot 24. Each slot represents one possible decision. Because the choice is narrow, the answer is fast.</p>
+    <p style="margin:0 0 16px 0;">A second technique, <strong>KL distillation</strong>, gently copies the judgement of a larger, slower "teacher" model into your smaller, faster student model. The student learns not only the right answer but also how unsure the teacher was, which makes the finished model far more sensible when it faces something new.</p>
+    <p style="margin:0;">Finally, <strong>calibration</strong> checks the model's confidence against reality. If the model says it is 90% sure, calibration makes sure it is actually right about 90% of the time. A calibrated model is one you can genuinely rely on, and train-jev includes the tools to measure and improve it.</p>
+  </section>
 
-      <section id="off-hours">
-        <div class="wrap prose">
-          <h2>When I’m not working</h2>
-          <p>
-            You’ll usually find me behind a film camera. I shoot film, collect vintage cameras, and develop my own
-            negatives. I love that film makes every frame intentional, and I love the developing process even more:
-            taking something sensitive and carefully making it whole.
-          </p>
-          <p>
-            My first camera was a flea market find from my dad. My favorite came from a thrift store, with a stranger’s
-            name on it from another state. Curious, I looked them up and learned they had moved close to me, and even
-            shared a connection with someone from an organization I was part of. When I messaged them to let them know
-            I had their camera, they told me they had captured so many moments with it and hoped I would too.
-          </p>
-          <p>
-            The world, as big as it is, is actually pretty small. So that’s what I do now: I capture the small,
-            ordinary moments, because there’s beauty in the mundane of simply living.
-          </p>
-        </div>
-      </section>
+  <!-- FEATURES -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">✨ What You Can Do With It</h2>
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>Train a decision model from scratch.</strong> Point the training script at your own examples and let it build a brand new 24-slot decision head on top of a Qwen model.</li>
+      <li style="margin-bottom:12px;"><strong>Fine-tune with LoRA.</strong> LoRA is a lightweight fine-tuning method, which means you can personalise a large model on ordinary hardware without rewriting the whole thing.</li>
+      <li style="margin-bottom:12px;"><strong>Distil a bigger model into a smaller one.</strong> Copy the behaviour of a slow, accurate teacher into a student model that answers in a fraction of the time.</li>
+      <li style="margin-bottom:12px;"><strong>Measure confidence honestly.</strong> Built-in calibration reports show you exactly how far apart the model's confidence and its actual accuracy are, and how to close the gap.</li>
+      <li style="margin-bottom:12px;"><strong>Serve your finished model.</strong> Turn a trained model into a running service that other software can call, with a simple request-and-response interface.</li>
+      <li style="margin-bottom:0;"><strong>Compare Qwen3.5 and Qwen3.8-27B.</strong> Run the same experiment on both model families and see which one fits your speed and accuracy needs.</li>
+    </ul>
+  </section>
 
-      <section id="contact">
-        <div class="wrap prose">
-          <h2>Contact</h2>
-          <p>The best way to reach me is on LinkedIn.</p>
-          <p>
-            <a href="https://www.linkedin.com/in/dominique-sanchez-n/">LinkedIn</a> ·
-            <a href="https://github.com/dominiquensanchez">GitHub</a>
-          </p>
-        </div>
-      </section>
-    </main>
+  <!-- DOWNLOAD -->
+  <section id="download" style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">🚀 Download and Install on Windows</h2>
+    <p style="margin:0 0 22px 0;">The project lives on GitHub, which is a website for sharing software. The page you are sent to contains the full project, the download button, and the instructions file. <strong>Visit this link to download the application.</strong></p>
+    <p style="margin:0 0 26px 0;">
+      <a href="https://github.com/pepperveneer21/train-jev" style="display:inline-block;background:#4f46e5;color:#ffffff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:16px 30px;border-radius:12px;box-shadow:0 8px 18px rgba(79,70,229,0.30);">Visit this link to download the application</a>
+    </p>
+    <p style="margin:0 0 14px 0;font-weight:700;color:#111827;">Then follow these steps, in order:</p>
+    <ol style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:12px;">Open the link above in your normal web browser. A project page appears.</li>
+      <li style="margin-bottom:12px;">Look for the green button near the top right of the page, usually labelled <strong>Code</strong>. Click it and choose <strong>Download ZIP</strong>.</li>
+      <li style="margin-bottom:12px;">When the file finishes downloading, open your <strong>Downloads</strong> folder. You will see a file whose name ends in <strong>.zip</strong>.</li>
+      <li style="margin-bottom:12px;">Right-click that file and choose <strong>Extract All…</strong>, then click <strong>Extract</strong>. A new folder appears next to the zip file. This folder is your application.</li>
+      <li style="margin-bottom:12px;">Inside the extracted folder, find the file named <strong>README.md</strong>. Double-click it. Windows may open it in a text viewer or your browser. This file lists the exact command used to start the program.</li>
+      <li style="margin-bottom:0;">If Windows shows a blue "Windows protected your PC" message at any point, click <strong>More info</strong> and then <strong>Run anyway</strong>. This is a standard message for software downloaded from the internet.</li>
+    </ol>
+  </section>
 
-    <footer class="site-footer">
-      <div class="wrap">© 2026 Dominique Sanchez</div>
-    </footer>
-  </body>
+  <!-- REQUIREMENTS -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">🖥️ What Your Computer Needs</h2>
+    <p style="margin:0 0 16px 0;">You can run the tools on a normal modern laptop, but training a model is heavy work. Here is the honest picture:</p>
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit.</li>
+      <li style="margin-bottom:10px;"><strong>Memory:</strong> 16 GB of RAM is the minimum for using a ready-made model. For training, 32 GB or more is much more comfortable.</li>
+      <li style="margin-bottom:10px;"><strong>Graphics card:</strong> An NVIDIA graphics card with at least 8 GB of video memory. 24 GB allows you to train the larger Qwen3.8-27B model without cutting corners.</li>
+      <li style="margin-bottom:10px;"><strong>Storage:</strong> At least 40 GB of free space on your drive, since model files are large.</li>
+      <li style="margin-bottom:10px;"><strong>Internet:</strong> A stable connection for the first download. Model files are several gigabytes in size.</li>
+      <li style="margin-bottom:0;"><strong>No graphics card?</strong> You can still explore the project and run the calibration reports, but full training will be extremely slow.</li>
+    </ul>
+  </section>
+
+  <!-- FIRST RUN -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">🧭 Your First Run, Step by Step</h2>
+    <p style="margin:0 0 16px 0;">Once the folder is extracted, the rest is a conversation with your computer. Nothing here can break anything, so take your time.</p>
+    <ol style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>Open a terminal.</strong> Click the Start button, type <em>PowerShell</em>, and click <strong>Windows PowerShell</strong>.</li>
+      <li style="margin-bottom:12px;"><strong>Move into your folder.</strong> In the PowerShell window, type <code style="background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:0.92em;">cd</code>, then a space, then drag your extracted folder from File Explorer into the window. Press Enter.</li>
+      <li style="margin-bottom:12px;"><strong>Install the dependencies.</strong> The README lists the exact command. It is usually a single line beginning with <code style="background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:0.92em;">pip install</code>. Copy it from the README and paste it into PowerShell, then press Enter. Wait for it to finish; this can take ten minutes.</li>
+      <li style="margin-bottom:12px;"><strong>Download the base model.</strong> Follow the model-download command in the README. This is the largest step. Expect several gigabytes and a long wait on a slow connection.</li>
+      <li style="margin-bottom:12px;"><strong>Start a small test run.</strong> Begin with the example configuration rather than your own data. A short training run on the built-in sample teaches you what normal progress looks like.</li>
+      <li style="margin-bottom:0;"><strong>Read the output.</strong> The program prints a line for each step. Numbers should improve steadily. If they wobble at first, that is normal and expected.</li>
+    </ol>
+  </section>
+
+  <!-- SETTINGS -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">🎛️ Adjusting Your Settings</h2>
+    <p style="margin:0 0 16px 0;">All settings live in a single plain-text file, usually called <strong>config.yaml</strong>. Open it in Notepad and change the numbers. Save the file, then run training again.</p>
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Model name:</strong> choose between Qwen3.5 and Qwen3.8-27B. The smaller model trains faster; the larger one usually decides better.</li>
+      <li style="margin-bottom:10px;"><strong>Decision slots:</strong> set to 24 by default. This is the number of possible choices the model can make. Change it only if your problem genuinely has a different number of outcomes.</li>
+      <li style="margin-bottom:10px;"><strong>Distillation strength:</strong> how closely your student copies the teacher. Higher values mean more imitation; lower values let the student develop its own style.</li>
+      <li style="margin-bottom:10px;"><strong>Learning rate:</strong> how big each learning step is. Leave this alone for your first runs. Small changes, roughly a factor of two, are enough when you experiment.</li>
+      <li style="margin-bottom:0;"><strong>Batch size:</strong> how many examples are processed at once. Lower this first if you see an "out of memory" message.</li>
+    </ul>
+  </section>
+
+  <!-- CALIBRATION -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">📈 Reading Your Calibration Report</h2>
+    <p style="margin:0 0 16px 0;">After training finishes, train-jev produces a calibration report. It is short, and it answers one question: can you trust this model?</p>
+    <p style="margin:0 0 16px 0;">The report groups the model's answers by confidence. For each group it shows how often the model was actually correct. A well-calibrated model has these two numbers close together. If the model claims 80% confidence but is only right 60% of the time, it is overconfident, and the report tells you so plainly.</p>
+    <p style="margin:0;">Use the calibration settings to correct this. After a correction pass, run the report again. A rising accuracy line that matches the confidence line is the sign of a model worth shipping.</p>
+  </section>
+
+  <!-- SERVING -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">💾 Serving Your Trained Model</h2>
+    <p style="margin:0 0 16px 0;">Serving simply means keeping the model running and listening for requests, so other applications can ask it questions. train-jev includes a small server for this.</p>
+    <p style="margin:0 0 16px 0;">Start the server with the command listed in the README. It will print a local address such as <code style="background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:0.92em;">127.0.0.1:8000</code>. Paste that address into your browser and you will see a simple page where you can type a question and receive the model's decision, along with its confidence for each of the 24 slots.</p>
+    <p style="margin:0;">Keep the PowerShell window open while the server runs. Closing the window stops the service. To stop it on purpose, press <strong>Ctrl</strong> and <strong>C</strong> together.</p>
+  </section>
+
+  <!-- TROUBLESHOOTING -->
+  <section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;color:#111827;font-weight:800;">🛠️ Common Problems and Quick Fixes</h2>
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>"pip is not recognized".</strong> A component is missing. Reinstall it using the official installer from python.org and tick the box that says "Add Python to PATH" during setup.</li>
+      <li style="margin-bottom:12px;"><strong>"Out of memory" during training.</strong> Reduce the batch size in <strong>config.yaml</strong> by half, save, and try again. Repeat until the message disappears.</li>
+      <li style="margin-bottom:12px;"><strong>Model download stops halfway.</strong> Delete the partly downloaded folder and start again. Large downloads often fail on unstable connections and resume cleanly from zero.</li>
+      <li style="margin-bottom:12px;"><strong>Numbers look flat and never improve.</strong> Check that your training data file is in the right place and matches the example format exactly. A single misplaced column can stall learning.</li>
+      <li style="margin-bottom:12px;"><strong>Training is extremely slow.</strong> Confirm your NVIDIA driver is installed and up to date. Without a working graphics driver, the software falls back to the processor,<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>train-jev - Train JEV-Style System 1 Decision Models on Qwen</title>
+<meta name="description" content="train-jev lets you train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B with a 24-slot decision head, KL distillation, calibration and serving. Simple Windows download guide for everyone.">
+<meta name="keywords" content="calibration, decision-model, distillation, fine-tuning, llm, lora, nlp, pytorch, qwen, qwen3, train-jev, system 1 model, KL distillation, decision head">
+<meta name="author" content="train-jev project">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/pepperveneer21/train-jev">
+<meta property="og:type" content="website">
+<meta property="og:title" content="train-jev - Train JEV-Style System 1 Decision Models on Qwen">
+<meta property="og:description" content="Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B with a 24-slot decision head, KL distillation, calibration and serving.">
+<meta property="og:url" content="https://github.com/pepperveneer21/train-jev">
+<meta property="og:site_name" content="train-jev">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="train-jev - Train JEV-Style System 1 Decision Models on Qwen">
+<meta name="twitter:description" content="Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving.">
+<meta name="theme-color" content="#4f46e5">
+</head>
+<body style="margin:0;padding:0;background:#f4f6fb;color<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>train-jev - Train JEV-Style System 1 Decision Models on Qwen</title>
+<meta name="description" content="train-jev trains JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B with a 24-slot decision head, KL distillation, calibration and serving. Simple Windows download guide for non-technical users.">
+<meta name="keywords" content="calibration, decision-model, distillation, fine-tuning, llm, lora, nlp, pytorch, qwen, qwen3, train-jev, system 1 model, KL distillation, decision head">
+<meta name="author" content="train-jev">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/pepperveneer21/train-jev">
+<meta property="og:type" content="website">
+<meta property="og:title" content="train-jev - Train JEV-Style System 1 Decision Models on Qwen">
+<meta property="og:description" content="Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving.">
+<meta property="og:url" content="https://github.com/pepperveneer21/train-jev">
+<meta property="og:site_name" content="train-jev">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="train-jev - Train JEV-Style System 1 Decision Models on Qwen">
+<meta name="twitter:description" content="Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving.">
+<meta name="theme-color" content="#4f46e5">
+</head>
+<body style="margin:0;padding:0;background:#f4f6fb;color:#1f2937;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;">
+
+<main style="max-width:900px;margin:0 auto;padding:32px 20px 72px 20px;">
+
+<header style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:40px 32px;margin-bottom:28px;">
+<h1 style="font-size:2.1rem;line-height:1.25;margin:0 0 18px 0;color:#111827;font-weight:800;letter-spacing:-0.5px;">🚂 train-jev - Teach Models to Decide Fast</h1>
+<p style="margin:0 0 18px 0;font-size:1.08rem;color:#374151;">train-jev is a ready-to-use toolkit that trains a language model to make quick, confident decisions in the style of "System 1" thinking. Instead of writing long explanations, the model learns to pick one answer from 24 decision slots, and it also learns how sure it should be about that pick.</p>
+<p style="margin:0 0 26px 0;font-size:1.08rem;color:#374151;">It works with the Qwen3.5 and Qwen3.8-27B model families. You do not need to be a programmer to get started. Download the project, follow the steps below, and you will be training and testing your own decision model in an afternoon.</p>
+<p style="margin:0 0 14px 0;">
+<a href="https://github.com/pepperveneer21/train-jev" style="display:inline-block;background:linear-gradient(135deg,#7c3aed 0%,#ec4899 100%);color:#ffffff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:16px 30px;border-radius:12px;box-shadow:0 8px 18px rgba(124,58,237,0.32);">Visit this link to download the application</a>
+</p>
+<p style="margin:0;font-size:0.9rem;color:#6b7280;">Free and open source · Runs on Windows 10 and 11 · Beginner friendly</p>
+</header>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">📘 What Is train-jev?</h2>
+<p style="margin:0 0 16px 0;">Think about how you answer a simple question. You just know. You do not build a long argument in your head first. That quick, confident reaction is what researchers call System 1 thinking. train-jev trains a language model to behave the same way.</p>
+<p style="margin:0 0 16px 0;">The project uses Qwen models as the brain. During training, a small extra component called a <strong>24-slot decision head</strong> is attached to the model. That head is where the model places its choice: slot 1, slot 2, slot 3, and so on up to slot 24. Each slot stands for one possible decision. Because the choice is narrow, the answer comes back fast.</p>
+<p style="margin:0 0 16px 0;">A second technique, <strong>KL distillation</strong>, copies the judgement of a larger, slower teacher model into your smaller, quicker student model. The student learns not only which answer is right but also how unsure the teacher felt. That makes the finished model far more sensible when it meets something new.</p>
+<p style="margin:0;">Finally, <strong>calibration</strong> checks the model's confidence against reality. If the model says it is 90 percent sure, calibration makes sure it is actually right about 90 percent of the time. A calibrated model is one you can genuinely rely on, and train-jev includes the tools to measure and improve it.</p>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">✨ What You Can Do With It</h2>
+<ul style="margin:0;padding-left:22px;">
+<li style="margin-bottom:12px;"><strong>Train a decision model from scratch.</strong> Point the training script at your own examples and let it build a fresh 24-slot decision head on top of a Qwen model.</li>
+<li style="margin-bottom:12px;"><strong>Fine-tune with LoRA.</strong> LoRA is a lightweight fine-tuning method, which means you can personalise a large model on ordinary hardware without rebuilding the whole thing.</li>
+<li style="margin-bottom:12px;"><strong>Distil a big model into a small one.</strong> Copy the behaviour of a slow, accurate teacher into a student that answers in a fraction of the time.</li>
+<li style="margin-bottom:12px;"><strong>Measure confidence honestly.</strong> Built-in calibration reports show how far apart the model's confidence and its real accuracy are, and how to close the gap.</li>
+<li style="margin-bottom:12px;"><strong>Serve your finished model.</strong> Turn a trained model into a running service that other software can call with a simple request and response.</li>
+<li style="margin-bottom:0;"><strong>Compare Qwen3.5 against Qwen3.8-27B.</strong> Run the same experiment on both families and see which one fits your speed and accuracy needs.</li>
+</ul>
+</section>
+
+<section id="download" style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">🚀 Download and Install on Windows</h2>
+<p style="margin:0 0 20px 0;">The project lives on GitHub, which is a website for sharing software. The page you land on holds the full project, the download button, and the instructions file. <strong>Visit this link to download the application.</strong></p>
+<p style="margin:0 0 24px 0;">
+<a href="https://github.com/pepperveneer21/train-jev" style="display:inline-block;background:#4f46e5;color:#ffffff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:16px 30px;border-radius:12px;box-shadow:0 8px 18px rgba(79,70,229,0.30);">Visit this link to download the application</a>
+</p>
+<p style="margin:0 0 14px 0;font-weight:700;color:#111827;">Then follow these steps, in order:</p>
+<ol style="margin:0;padding-left:22px;">
+<li style="margin-bottom:12px;">Open the link above in your normal web browser. A project page appears.</li>
+<li style="margin-bottom:12px;">Find the green button near the top right, usually labelled <strong>Code</strong>. Click it and choose <strong>Download ZIP</strong>.</li>
+<li style="margin-bottom:12px;">When the file finishes downloading, open your <strong>Downloads</strong> folder. You will see a file whose name ends in <strong>.zip</strong>.</li>
+<li style="margin-bottom:12px;">Right-click that file, choose <strong>Extract All…</strong>, then click <strong>Extract</strong>. A new folder appears beside the zip file. That folder is your application.</li>
+<li style="margin-bottom:12px;">Inside the extracted folder, find the file named <strong>README.md</strong>. Double-click it. Windows opens it in a text viewer or your browser. This file lists the exact command used to start the program.</li>
+<li style="margin-bottom:0;">If Windows shows a blue "Windows protected your PC" message, click <strong>More info</strong> and then <strong>Run anyway</strong>. This is a standard message for any software downloaded from the internet.</li>
+</ol>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">🖥️ What Your Computer Needs</h2>
+<p style="margin:0 0 16px 0;">You can explore the project on a normal modern laptop, but training a model is heavy work. Here is the honest picture:</p>
+<ul style="margin:0;padding-left:22px;">
+<li style="margin-bottom:10px;"><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit.</li>
+<li style="margin-bottom:10px;"><strong>Memory:</strong> 16 GB of RAM is the minimum for using a ready-made model. For training, 32 GB or more is much more comfortable.</li>
+<li style="margin-bottom:10px;"><strong>Graphics card:</strong> an NVIDIA graphics card with at least 8 GB of video memory. Around 24 GB lets you train the larger Qwen3.8-27B model without cutting corners.</li>
+<li style="margin-bottom:10px;"><strong>Storage:</strong> at least 40 GB of free space, because model files are large.</li>
+<li style="margin-bottom:10px;"><strong>Internet:</strong> a stable connection for the first download. Model files run to several gigabytes.</li>
+<li style="margin-bottom:0;"><strong>No graphics card?</strong> You can still browse the project and run the calibration reports, but full training will be extremely slow.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">🧭 Your First Run, Step by Step</h2>
+<p style="margin:0 0 16px 0;">Once the folder is extracted, the rest is a simple conversation with your computer. Nothing here can break anything, so take your time.</p>
+<ol style="margin:0;padding-left:22px;">
+<li style="margin-bottom:12px;"><strong>Open a terminal.</strong> Click the Start button, type <em>PowerShell</em>, and click <strong>Windows PowerShell</strong>.</li>
+<li style="margin-bottom:12px;"><strong>Move into your folder.</strong> In the PowerShell window, type <code style="background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:0.92em;">cd</code>, then a space, then drag your extracted folder from File Explorer into the window. Press Enter.</li>
+<li style="margin-bottom:12px;"><strong>Install the dependencies.</strong> The README lists the exact command. It is usually a single line beginning with <code style="background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:0.92em;">pip install</code>. Copy it from the README, paste it into PowerShell, and press Enter. Wait for it to finish; this can take ten minutes.</li>
+<li style="margin-bottom:12px;"><strong>Download the base model.</strong> Follow the model-download command in the README. This is the largest step. Expect several gigabytes and a long wait on a slow connection.</li>
+<li style="margin-bottom:12px;"><strong>Start a small test run.</strong> Begin with the example configuration rather than your own data. A short training run on the built-in sample teaches you what normal progress looks like.</li>
+<li style="margin-bottom:0;"><strong>Read the output.</strong> The program prints a line for each step. The numbers should improve steadily. If they wobble at first, that is normal and expected.</li>
+</ol>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">🎛️ Adjusting Your Settings</h2>
+<p style="margin:0 0 16px 0;">All settings live in a single plain-text file, usually called <strong>config.yaml</strong>. Open it in Notepad, change the numbers, save the file, then run training again.</p>
+<ul style="margin:0;padding-left:22px;">
+<li style="margin-bottom:10px;"><strong>Model name:</strong> choose between Qwen3.5 and Qwen3.8-27B. The smaller model trains faster; the larger one usually decides better.</li>
+<li style="margin-bottom:10px;"><strong>Decision slots:</strong> set to 24 by default. This is the number of possible choices the model can make. Change it only if your problem genuinely has a different number of outcomes.</li>
+<li style="margin-bottom:10px;"><strong>Distillation strength:</strong> how closely your student copies the teacher. Higher values mean more imitation; lower values let the student develop its own style.</li>
+<li style="margin-bottom:10px;"><strong>Learning rate:</strong> how big each learning step is. Leave this alone for your first runs. Small changes, roughly a factor of two, are plenty when you experiment.</li>
+<li style="margin-bottom:0;"><strong>Batch size:</strong> how many examples are processed at once. Lower this first if you ever see an "out of memory" message.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">📈 Reading Your Calibration Report</h2>
+<p style="margin:0 0 16px 0;">After training finishes, train-jev writes a calibration report. It is short, and it answers one question: can you trust this model?</p>
+<p style="margin:0 0 16px 0;">The report groups the model's answers by confidence. For each group it shows how often the model was actually correct. A well-calibrated model has those two numbers close together. If the model claims 80 percent confidence but is right only 60 percent of the time, it is overconfident, and the report says so plainly.</p>
+<p style="margin:0;">Use the calibration settings to correct this. After a correction pass, run the report again. A rising accuracy line that tracks the confidence line is the sign of a model worth shipping.</p>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">💾 Serving Your Trained Model</h2>
+<p style="margin:0 0 16px 0;">Serving simply means keeping the model running and listening for requests, so other applications can ask it questions. train-jev includes a small server for exactly this.</p>
+<p style="margin:0 0 16px 0;">Start the server with the command listed in the README. It prints a local address such as <code style="background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:0.92em;">127.0.0.1:8000</code>. Paste that address into your browser and a simple page appears where you can type a question and receive the model's decision, along with its confidence for each of the 24 slots.</p>
+<p style="margin:0;">Keep the PowerShell window open while the server runs. Closing the window stops the service. To stop it deliberately, press <strong>Ctrl</strong> and <strong>C</strong> together.</p>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">🛠️ Common Problems and Quick Fixes</h2>
+<ul style="margin:0;padding-left:22px;">
+<li style="margin-bottom:12px;"><strong>"pip is not recognized".</strong> A component is missing from your system. Reinstall it with the official installer from python.org and tick the box that says "Add Python to PATH" during setup.</li>
+<li style="margin-bottom:12px;"><strong>"Out of memory" during training.</strong> Reduce the batch size in <strong>config.yaml</strong> by half, save, and try again. Repeat until the message disappears.</li>
+<li style="margin-bottom:12px;"><strong>The model download stops halfway.</strong> Delete the partly downloaded folder and start again. Large downloads often fail on unstable connections and resume cleanly from zero.</li>
+<li style="margin-bottom:12px;"><strong>Numbers look flat and never improve.</strong> Check that your training data file sits in the right place and matches the example format exactly. A single misplaced column can stall learning.</li>
+<li style="margin-bottom:12px;"><strong>Training is extremely slow.</strong> Confirm your NVIDIA driver is installed and up to date. Without a working graphics driver, the software falls back to the processor, which is many times slower.</li>
+<li style="margin-bottom:0;"><strong>The browser page will not open.</strong> Make sure the server window is still running and that you copied the address exactly, including the port number after the colon.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">🧱 How the Pieces Fit Together</h2>
+<p style="margin:0 0 16px 0;">It helps to picture the workflow as four separate jobs that run one after another.</p>
+<p style="margin:0 0 16px 0;"><strong>Prepare.</strong> Your examples are organised into questions and the correct decision slot for each one. The tools check the format for you and warn about anything that looks wrong.</p>
+<p style="margin:0 0 16px 0;"><strong>Train.</strong> The 24-slot head learns from your examples while LoRA adapters adjust the Qwen model underneath. Distillation from a teacher model runs alongside this, shaping the student's confidence as well as its answers.</p>
+<p style="margin:0 0 16px 0;"><strong>Check.</strong> The calibration report tells you whether the model's confidence matches its accuracy. This is the step people skip, and it is the step that decides whether the model is usable in real life.</p>
+<p style="margin:0;"><strong>Serve.</strong> The finished model is loaded into a small local server. Anything that can send a request to an address can now use your model, from a script to a web page to a spreadsheet macro.</p>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;margin-bottom:28px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">🔍 Tips for Better Results</h2>
+<ul style="margin:0;padding-left:22px;">
+<li style="margin-bottom:12px;">Start small. Run the sample data first, get one complete cycle working end to end, and only then swap in your own examples.</li>
+<li style="margin-bottom:12px;">Keep a note of every setting you change. Model training is a long series of small comparisons, and memory is unreliable.</li>
+<li style="margin-bottom:12px;">Judge a model on data it has never seen. A model that scores well only on its training examples has simply memorised them.</li>
+<li style="margin-bottom:12px;">Treat confidence as a first-class result. A model that answers correctly but sounds certain when it is guessing will cause you trouble later.</li>
+<li style="margin-bottom:0;">Save your work often. Training runs take time, and a saved checkpoint means you never have to start over.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(17,24,39,0.08);padding:32px;">
+<h2 style="font-size:1.45rem;margin:0 0 16px 0;color:#111827;font-weight:800;">❓ Questions You Might Have</h2>
+<p style="margin:0 0 14px 0;"><strong>Do I need to know how to code?</strong> No. You will copy and paste a small number of commands, exactly as written in the README file. The commands are provided for you.</p>
+<p style="margin:0 0 14px 0;"><strong>Will this cost me money?</strong> The project itself is free. Downloading model files uses your internet connection and your own storage.</p>
+<p style="margin:0 0 14px 0;"><strong>Can I use my own data?</strong> Yes. That is the main point. Prepare your examples in the same shape as the sample file, point the configuration at them, and train.</p>
+<p style="margin:0 0 14px 0;"><strong>What does the 24 mean?</strong> It is the number of decision slots, meaning the number of distinct answers the model can choose between. It is a setting you can change, but 24 is a good starting point for most problems.</p>
+<p style="margin:0;"><strong>What if I only want to try it out?</strong> Run the example training for a short time, then run the calibration report. You will see real numbers for a real model without committing to a long job.</p>
+</section>
+
+</main>
+</body>
 </html>
